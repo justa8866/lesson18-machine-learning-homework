@@ -1,9 +1,5 @@
 # Lekcja 18 — uczenie maszynowe
 
-Praca domowa z Data Science: 20 zadań w Pythonie obejmujących klasyfikację,
-regresję, klasteryzację, redukcję wymiarowości i ocenę modeli.
-Każde zadanie znajduje się w osobnym pliku i można je uruchomić niezależnie.
-
 ## Uruchomienie
 
 Wymagany jest Python oraz biblioteki wymienione w `requirements.txt`.
